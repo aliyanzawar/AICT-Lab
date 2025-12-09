@@ -1,0 +1,48 @@
+body{
+    background: linear-gradient(to right,rgb(218, 143, 4),rgb(213, 9, 9));
+}
+.nav{
+    width: 250px;
+    position: absolute;
+    top: 2%;
+    left: 0px;
+}
+.nav a{
+    width: 350px;
+    height: 50px;
+    margin: 5px 0;
+    float:none;
+    display: inline-block;
+    background-color: black;
+    font-size: 28px;
+    margin-top: 5px;
+    text-align: center;
+}
+a:link,a:visited{
+display:block;
+font-weight:bold;
+color:#FFFFFF;
+background-color:black;
+width:130px;
+text-align:center;
+padding:10px;
+padding-top:5px;
+text-transform:uppercase;
+text-decoration:none;
+font-size:17px;
+overflow:hidden;
+margin-top:30px;
+}
+
+a:hover,a:active{
+background-color:Brown; 
+}
+.content{
+    margin-left: 60px;
+    margin-top: 290px;
+    text-align: center;
+}
+footer{
+    margin-top: 250px;
+    text-align: center;
+}
